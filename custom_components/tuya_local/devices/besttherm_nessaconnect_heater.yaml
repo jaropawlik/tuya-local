@@ -3,6 +3,9 @@ products:
   - id: cah82hbbptejszgh
     manufacturer: Bestherm
     model: Nessa Connect
+  - id: sj3sjgzjh3jcigqi
+    manufacturer: Bestherm
+    model: Lesso Connect
 entities:
   - entity: climate
     translation_key: heater
@@ -83,6 +86,7 @@ entities:
     dps:
       - id: 101
         type: integer
+        optional: true
         name: sensor
         unit: kWh
         class: total_increasing
@@ -95,6 +99,7 @@ entities:
     dps:
       - id: 102
         type: integer
+        optional: true
         name: sensor
         unit: min
         class: measurement
